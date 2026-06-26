@@ -1,0 +1,18 @@
+# Python
+__pycache__/
+*.pyc
+.env
+venv/
+
+# Whisper / media outputs
+*.mp4
+*.mp3
+*.wav
+transcript.txt
+
+# OS
+.DS_Store
+
+# Secret API key - never commit this
+gemini_key.txt
+.env
